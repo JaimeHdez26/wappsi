@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "wappsi",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["-e", "const h=require('http'),fs=require('fs'),path=require('path'),p=process.env.PORT||3005;h.createServer((req,res)=>{const f=path.join(process.cwd(),'index.html');res.writeHead(200,{'Content-Type':'text/html'});res.end(fs.readFileSync(f))}).listen(p,()=>console.log('ready on '+p))"],
+      "port": 3005,
+      "autoPort": true
+    }
+  ]
+}
